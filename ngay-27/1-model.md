@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Khách hàng cá nhân tự bấm thanh toán gói 99.000đ/tháng (hoặc dùng gói miễn phí 3 cuộc họp/tháng) trực tiếp qua cổng thanh toán trên app, không qua doanh nghiệp hay đối tác trung gian.
+- Ai dùng: Chính người dùng cá nhân đó tự cài và mở app Keeply để ghi âm, viết biên bản cuộc họp hằng ngày/hằng tuần. Người trả tiền và người dùng là một.
+- Chạm người dùng cuối: Không có trung gian vì Keeply phân phối trực tiếp app đến người dùng cá nhân, sở hữu trực tiếp tài khoản, dữ liệu sử dụng và trải nghiệm sản phẩm.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Chúng tôi là B2C vì tiền đến trực tiếp từ khách hàng cá nhân tự trả 99.000đ/tháng, người dùng thật chính là người trả tiền đó, và chúng tôi chạm trực tiếp họ qua app Keeply mà không qua bên trung gian nào.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
@@ -23,9 +23,6 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Sau 30 ngày, tỷ lệ người ở lại đã ngừng rơi chưa | Chưa đo được, làm được trong 2 tuần | Cần truy vấn bảng sự kiện app theo cohort đăng ký đủ 30–60 ngày để vẽ đường giữ chân (retention curve) |
+| % người mới làm được một việc có ích ngay ngày đầu | Đo được hôm nay | Bảng sự kiện app (event hoàn thành 1 biên bản cuộc họp đầu tiên trong 24 giờ sau đăng ký) |
+| Tiền AI của nhóm dùng nặng ÷ doanh thu mỗi người | Đo được hôm nay | Khối 1: chi phí AI nhóm 10% dùng nặng 85.000đ ÷ giá gói 99.000đ ≈ 0,86; cần gắn user_id vào hóa đơn STT/LLM để theo dõi hằng tuần |
