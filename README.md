@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt tuần đầu (D7), hiện chưa có số D7 (mới có D1 = 34% = 4.080/12.000), màu XÁM.
+- Luật chạy đầu tiên: Luật 3 ⏹, vì tỷ lệ chuyển đổi dùng thử sang trả tiền (O1) ở Khối 2 chỉ đạt 5,1% (< ngưỡng Đỏ 6,6%) trên 12.000 đăng ký mới (cuối tháng có 9.000 người dùng miễn phí so với 610 người trả tiền).
+- Tôi sẽ KHÔNG: Không giảm giá gói 99.000đ xuống thấp hơn mức 70.000đ lãi gộp vì sẽ phá vỡ mục tiêu hoàn vốn CAC 6 tháng.
